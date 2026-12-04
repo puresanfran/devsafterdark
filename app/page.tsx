@@ -730,7 +730,7 @@ export default function Home() {
           <div className="steps">
             <div className="step"><span className="step-num">1.</span><div><div className="step-k">Pitch</div><div className="step-v">A paragraph or two. The arc, not the bullet points.</div></div></div>
             <div className="step"><span className="step-num">2.</span><div><div className="step-k">Read</div><div className="step-v">We reply within a week. Promise.</div></div></div>
-            <div className="step"><span className="step-num">3.</span><div><div className="step-k">Record</div><div className="step-v">One hour over Zoom. Cocktails optional.</div></div></div>
+            <div className="step"><span className="step-num">3.</span><div><div className="step-k">Record</div><div className="step-v">About 45 minutes in Riverside. Cocktails optional.</div></div></div>
             <div className="step"><span className="step-num">4.</span><div><div className="step-k">Run</div><div className="step-v">You see the edit. We publish. You brag.</div></div></div>
           </div>
         </div>
