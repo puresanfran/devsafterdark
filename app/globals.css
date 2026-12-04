@@ -312,9 +312,11 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 .host .ph { aspect-ratio: 4/5; overflow: hidden; position: relative; }
 .host .ph img { width: 100%; height: 100%; object-fit: cover; object-position: top center; filter: grayscale(20%); transition: filter 0.3s; }
 .host:hover .ph img { filter: grayscale(0%); }
-.host-row { display: flex; align-items: flex-end; gap: 10px; margin-top: 22px; padding-bottom: 12px; border-bottom: 1px solid var(--accent); }
-.host-name { font-family: var(--serif); font-weight: 600; font-size: clamp(18px, 1.8vw, 28px); letter-spacing: -0.02em; margin: 0; flex: 1; min-width: 0; }
-.host-handle { color: var(--mute); white-space: nowrap; }
+.host-row { margin-top: 22px; padding-bottom: 12px; border-bottom: 1px solid var(--accent); }
+.host-name { font-family: var(--serif); font-weight: 600; font-size: clamp(18px, 1.8vw, 28px); letter-spacing: -0.02em; margin: 0; }
+.host-li { position: absolute; bottom: 10px; right: 10px; width: 26px; height: 26px; color: var(--accent); display: flex; align-items: center; justify-content: center; transition: opacity 0.15s; }
+.host-li:hover { opacity: 0.7; }
+.host-li svg { width: 20px; height: 20px; fill: currentColor; }
 .host-role { font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--accent); margin-top: 14px; line-height: 1.3; }
 .host-bio { font-size: 14.5px; line-height: 1.78; color: var(--fg); opacity: 0.9; margin-top: 14px; max-width: 52ch; }
 .host-bio-btn { background: none; border: none; padding: 0; margin-top: 16px; cursor: pointer; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mute); transition: color 0.15s; display: block; }
