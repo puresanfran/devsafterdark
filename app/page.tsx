@@ -39,7 +39,7 @@ export default function Home() {
       'Community Architecture with Jennifer Nixon',
       'Crafting Success with Steve Laham',
       'Rolling In The Deep (Research) with Daniel Jacobson',
-      'Coming Soon', // Ep 27 — missing audio
+      'Excellence In E-Commerce with Parag Jagdale', // Ep 27
       'Be the Hero with Paul Maxwell',
       'SEO in the AI World with Victor Pan',
       'Sandboxes and Smile Files with Denise Thijzen',
@@ -67,7 +67,7 @@ export default function Home() {
       11:'1:07:01', 12:'1:16:02', 13:'1:06:41', 14:'1:01:57', 15:'1:17:21',
       16:'1:06:29', 17:'1:12:14', 18:'57:16',  19:'1:07:52', 20:'1:00:23',
       21:'1:07:46', 22:'1:07:55', 23:'1:06:06', 24:'1:04:05', 25:'1:06:46',
-      26:'1:06:03', 27:'',         28:'1:01:12', 29:'1:06:10', 30:'1:12:29',
+      26:'1:06:03', 27:'1:05:50',  28:'1:01:12', 29:'1:06:10', 30:'1:12:29',
       31:'1:08:12', 32:'1:11:50', 33:'1:25:32', 34:'1:18:03', 35:'48:01',
       36:'57:44',   37:'53:53',   38:'1:13:10', 39:'41:53',   40:'56:21',
       41:'57:52',   42:'1:03:53',
@@ -78,7 +78,7 @@ export default function Home() {
       const volEpNum = i + 1;
       const guest = extractGuest(title);
       const paddedVolEp = String(volEpNum).padStart(3, '0');
-      const audioUrl = volume === 1 && volEpNum !== 27
+      const audioUrl = volume === 1
         ? `https://pqftev3ixyccqz09.public.blob.vercel-storage.com/episodes/vol1/ep-${paddedVolEp}.mp3`
         : null;
       return {
