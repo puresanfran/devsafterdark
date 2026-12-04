@@ -307,10 +307,11 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 /* ═══ HOSTS ═══ */
 .hosts-layout { display: grid; grid-template-columns: 2fr 1fr; gap: clamp(32px, 4vw, 64px); align-items: start; }
 @media (max-width: 1100px) { .hosts-layout { grid-template-columns: 1fr; } }
-.hosts-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 2.5vw, 36px); padding-top: 32px; }
+.hosts-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 2.5vw, 36px); padding-top: 40px; }
 @media (max-width: 720px)  { .hosts-grid { grid-template-columns: 1fr; } }
-.host .ph { aspect-ratio: 4/5; overflow: visible; position: relative; }
-.host .ph img { width: 100%; height: calc(100% + 32px); margin-top: -32px; object-fit: cover; object-position: top center; filter: grayscale(20%); transition: filter 0.3s; display: block; position: relative; z-index: 2; }
+.host { background: var(--paper); border: 1px solid var(--line); padding: clamp(14px, 2vw, 24px); padding-top: 0; overflow: visible; }
+.host .ph { aspect-ratio: 4/5; overflow: visible; position: relative; margin-top: -40px; }
+.host .ph img { width: 100%; height: 100%; object-fit: cover; object-position: top center; filter: grayscale(20%); transition: filter 0.3s; display: block; position: relative; z-index: 2; }
 .host:hover .ph img { filter: grayscale(0%); }
 .host-row { margin-top: 22px; padding-bottom: 12px; border-bottom: 1px solid var(--accent); }
 .host-name { font-family: var(--serif); font-weight: 600; font-size: clamp(18px, 1.8vw, 28px); letter-spacing: -0.02em; margin: 0; }
