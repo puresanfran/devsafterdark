@@ -314,7 +314,7 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 .host:hover .ph img { filter: grayscale(0%); }
 .host-row { margin-top: 22px; padding-bottom: 12px; border-bottom: 1px solid var(--accent); }
 .host-name { font-family: var(--serif); font-weight: 600; font-size: clamp(18px, 1.8vw, 28px); letter-spacing: -0.02em; margin: 0; }
-.host-li { position: absolute; bottom: 10px; right: 10px; width: 36px; height: 36px; color: var(--accent); display: flex; align-items: center; justify-content: center; transition: opacity 0.15s; }
+.host-li { position: absolute; bottom: 10px; right: 10px; width: 36px; height: 36px; color: var(--accent); display: flex; align-items: center; justify-content: center; transition: opacity 0.15s; z-index: 3; }
 .host-li:hover { opacity: 0.7; }
 .host-li svg { width: 30px; height: 30px; fill: currentColor; filter: drop-shadow(0 1px 3px rgba(0,0,0,0.7)) drop-shadow(0 0px 6px rgba(0,0,0,0.5)); }
 .host-role { font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--accent); margin-top: 14px; line-height: 1.3; }
