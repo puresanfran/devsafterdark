@@ -422,36 +422,6 @@ export default function Home() {
     }
     document.addEventListener('keydown', handleModalKey);
 
-    /* ── Host bio modal ── */
-    const hostModal = document.getElementById('hostBioModal') as HTMLElement;
-    const hostModalImg = document.getElementById('hostModalImg') as HTMLImageElement;
-    const hostModalName = document.getElementById('hostModalName') as HTMLElement;
-    const hostModalRole = document.getElementById('hostModalRole') as HTMLElement;
-    const hostModalBio = document.getElementById('hostModalBio') as HTMLElement;
-
-    function openHostModal(btn: HTMLElement) {
-      hostModalImg.src = btn.dataset.img || '';
-      hostModalImg.alt = btn.dataset.name || '';
-      hostModalName.textContent = btn.dataset.name || '';
-      hostModalRole.textContent = btn.dataset.role || '';
-      hostModalBio.textContent = btn.dataset.bio || '';
-      hostModal.classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-    function closeHostModal() {
-      hostModal.classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    document.querySelectorAll('.host-bio-btn').forEach(btn => {
-      btn.addEventListener('click', () => openHostModal(btn as HTMLElement));
-    });
-    document.getElementById('hostModalClose')?.addEventListener('click', closeHostModal);
-    document.getElementById('hostModalBackdrop')?.addEventListener('click', closeHostModal);
-    document.addEventListener('keydown', (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && hostModal.classList.contains('open')) closeHostModal();
-    });
-
     /* ── Nav scroll + active section ── */
     const nav = document.getElementById('mainNav') as HTMLElement;
     const navLinks = document.querySelectorAll('.nav-links a');
@@ -730,11 +700,6 @@ export default function Home() {
                   <h3 className="host-name">Nick James Laporte</h3>
                 </div>
                 <div className="host-role">&quot;Recovering SEO. Designs by candlelight.&quot;</div>
-                <button className="host-bio-btn mono"
-                  data-name="Nick James Laporte"
-                  data-role="&quot;Recovering SEO. Designs by candlelight.&quot;"
-                  data-bio="Nick Laporte is the founder, host, and chaos coordinator of Developers:After Dark. When he's not convincing developers to open up about their fears on a podcast, he's building things out of PVC pipe and buying domain names no one asked for. He considers the show &quot;more than 1s and 0s,&quot; which is either very profound or a cry for help. Probably both."
-                  data-img="/assets/nick-bio.png">Read bio ↗</button>
               </div>
               <div className="host">
                 <div className="ph">
@@ -745,11 +710,6 @@ export default function Home() {
                   <h3 className="host-name">Dennis Edson</h3>
                 </div>
                 <div className="host-role">&quot;He edits out our mistakes so we sound smarter than we are.&quot;</div>
-                <button className="host-bio-btn mono"
-                  data-name="Dennis Edson"
-                  data-role="&quot;He edits out our mistakes so we sound smarter than we are.&quot;"
-                  data-bio="Dennis Edson co-hosts, edits, and somehow keeps Developers:After Dark from sounding like a conference call gone wrong. Armed with a license to create awesome things, Dennis is the quiet backbone of the operation, the kind of person who writes &quot;very clear notes&quot; in the comments of a budget doc while everyone else is panicking. He is the show's signal-to-noise ratio."
-                  data-img="/assets/dennis-bio.png">Read bio ↗</button>
               </div>
               <div className="host">
                 <div className="ph">
@@ -760,11 +720,6 @@ export default function Home() {
                   <h3 className="host-name">A.J. La Porte</h3>
                 </div>
                 <div className="host-role">&quot;Co-host, producer, and the reason there&apos;s a plan.&quot;</div>
-                <button className="host-bio-btn mono"
-                  data-name="A.J. La Porte"
-                  data-role="&quot;Co-host, producer, and the reason there's a plan.&quot;"
-                  data-bio="A.J. LaPorte is the producer and co-host of Developers:After Dark, which means he's the one making sure things actually happen while Nick talks and Dennis edits. Part of the legendary LaPorte duo on the show, A.J. brings the structure to the storytelling, the kind of behind-the-scenes energy that makes everyone else look organized. He has not yet bought a domain name for this."
-                  data-img="/assets/aj-bio.png">Read bio ↗</button>
               </div>
             </div>
           </div>
@@ -778,21 +733,6 @@ export default function Home() {
           </div>
         </div>
 
-        {/* HOST BIO MODAL */}
-        <div className="host-modal" id="hostBioModal" role="dialog" aria-modal="true" aria-label="Host bio">
-          <div className="host-modal-backdrop" id="hostModalBackdrop"></div>
-          <div className="host-modal-box">
-            <button className="host-modal-close" id="hostModalClose" aria-label="Close">✕</button>
-            <div className="host-modal-ph">
-              <img id="hostModalImg" src="" alt="" />
-            </div>
-            <div className="host-modal-body">
-              <h3 id="hostModalName" className="host-name"></h3>
-              <div id="hostModalRole" className="host-role"></div>
-              <p id="hostModalBio" className="host-bio"></p>
-            </div>
-          </div>
-        </div>
       </section>
 
       {/* PITCH */}
