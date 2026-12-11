@@ -724,7 +724,7 @@ export default function Home() {
             </div>
           </div>
           <div className="slack-panel">
-            <img src="/assets/slack-community.png" alt="Developers After Dark Slack community" className="slack-img" loading="lazy" decoding="async" />
+            <img src="/assets/slack-community.webp" alt="Developers After Dark Slack community" className="slack-img" loading="lazy" decoding="async" />
             <div className="slack-body">
               <h3 className="slack-title">Join the Community</h3>
               <p className="slack-desc">Connect with the developers, designers, and digital makers who show up in every episode. The conversation keeps going after the mic cuts out.</p>
