@@ -2,7 +2,11 @@ import { put } from '@vercel/blob';
 import { readFileSync, readdirSync } from 'fs';
 import { join } from 'path';
 
-const TOKEN = 'vercel_blob_rw_Pqftev3IXYCCQZ09_PHSkdoU2OeEZ2B13ugWi4wg0yrOMWY';
+const TOKEN = process.env.BLOB_READ_WRITE_TOKEN;
+if (!TOKEN) {
+  console.error('BLOB_READ_WRITE_TOKEN is not set. Set it in your environment before running this script.');
+  process.exit(1);
+}
 const AUDIO_DIR = 'D:\\Clients\\Developers-After-Dark\\Episodes\\audio';
 
 function parseEpNumber(filename) {
