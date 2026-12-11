@@ -307,7 +307,7 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 
 /* ═══ HOSTS ═══ */
 .hosts-layout { display: grid; grid-template-columns: 2fr 1fr; gap: clamp(32px, 4vw, 64px); align-items: start; }
-@media (max-width: 1100px) { .hosts-layout { grid-template-columns: 1fr; } }
+@media (max-width: 1400px) { .hosts-layout { grid-template-columns: 1fr; } }
 .hosts-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 2.5vw, 36px); padding-top: 32px; }
 @media (max-width: 720px)  { .hosts-grid { grid-template-columns: 1fr; } }
 .host .ph { aspect-ratio: 4/5; overflow: visible; position: relative; }
@@ -330,14 +330,14 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 .slack-title { font-family: var(--serif); font-weight: 600; font-size: clamp(22px, 2.4vw, 32px); letter-spacing: -0.02em; margin: 0; }
 .slack-desc { font-size: 14.5px; line-height: 1.78; color: var(--fg); opacity: 0.85; margin: 0; }
 /* Medium: card sits under the hosts, bird left, text right. Small: stacks again. */
-@media (max-width: 1100px) and (min-width: 641px) {
+@media (max-width: 1400px) and (min-width: 641px) {
   .slack-panel { flex-direction: row; align-items: center; }
   .slack-img { width: 40%; flex: 0 0 40%; padding: clamp(20px, 3vw, 36px); }
   .slack-body { flex: 1; padding-left: 0; }
 }
 @media (max-width: 640px) { .slack-img { max-height: 260px; } }
 /* Side by side with the hosts: match host card height, image shrinks to fit */
-@media (min-width: 1101px) {
+@media (min-width: 1401px) {
   .hosts-layout { align-items: stretch; }
   .slack-img { flex: 1 1 0; height: 0; min-height: 0; padding: 12px 20px 0; }
   .slack-body { padding: 12px 20px 20px; gap: 10px; }
