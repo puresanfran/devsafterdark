@@ -728,7 +728,7 @@ export default function Home() {
             <div className="slack-body">
               <h3 className="slack-title">Join the Community</h3>
               <p className="slack-desc">Connect with the developers, designers, and digital makers who show up in every episode. The conversation keeps going after the mic cuts out.</p>
-              <a className="slack-cta mono" href="#" target="_blank" rel="noopener noreferrer">Join Slack ↗</a>
+              <a className="slack-cta mono" href="https://join.slack.com/t/devsafterdark/shared_invite/zt-4hllwk6wk-mESYlS9WrnmcFudoCSRpEw" target="_blank" rel="noopener noreferrer">Join Slack ↗</a>
             </div>
           </div>
         </div>

@@ -330,6 +330,15 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 .slack-desc { font-size: 14.5px; line-height: 1.78; color: var(--fg); opacity: 0.85; margin: 0; }
 .slack-cta { display: inline-block; color: var(--accent); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; transition: opacity 0.15s; }
 .slack-cta:hover { opacity: 0.7; }
+/* Side by side with the hosts: match host card height, image shrinks to fit */
+@media (min-width: 1101px) {
+  .hosts-layout { align-items: stretch; }
+  .slack-panel { margin-top: 32px; }
+  .slack-img { flex: 1 1 0; height: 0; min-height: 0; padding: 16px 20px 0; }
+  .slack-body { padding: 14px 20px 18px; gap: 8px; }
+  .slack-title { font-size: clamp(20px, 1.7vw, 24px); }
+  .slack-desc { font-size: 13px; line-height: 1.55; }
+}
 
 
 /* ═══ PITCH ═══ */
