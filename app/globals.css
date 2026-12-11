@@ -329,6 +329,13 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 .slack-body { padding: clamp(20px, 3vw, 36px); display: flex; flex-direction: column; gap: 14px; }
 .slack-title { font-family: var(--serif); font-weight: 600; font-size: clamp(22px, 2.4vw, 32px); letter-spacing: -0.02em; margin: 0; }
 .slack-desc { font-size: 14.5px; line-height: 1.78; color: var(--fg); opacity: 0.85; margin: 0; }
+/* Medium: card sits under the hosts, bird left, text right. Small: stacks again. */
+@media (max-width: 1100px) and (min-width: 641px) {
+  .slack-panel { flex-direction: row; align-items: center; }
+  .slack-img { width: 40%; flex: 0 0 40%; padding: clamp(20px, 3vw, 36px); }
+  .slack-body { flex: 1; padding-left: 0; }
+}
+@media (max-width: 640px) { .slack-img { max-height: 260px; } }
 /* Side by side with the hosts: match host card height, image shrinks to fit */
 @media (min-width: 1101px) {
   .hosts-layout { align-items: stretch; }
