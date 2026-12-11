@@ -88,9 +88,10 @@ h1, h2, h3 { margin: 0; }
 .btn-ghost:hover { border-color: var(--accent); color: var(--accent); filter: none; }
 .btn-ghost:hover svg { color: var(--accent); fill: var(--accent); }
 .btn-primary { display: inline-flex; align-items: center; gap: 8px; }
+.btn-lg { font-size: 15px; }
 @media (max-width: 540px) { .btn-ghost.hide-sm { padding: 0; width: 34px; height: 34px; justify-content: center; gap: 0; } .btn-ghost.hide-sm .btn-label { display: none; } }
 .eyebrow-row { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; padding-bottom: 4px; }
-.vol2-pill { display: inline-block; padding: 5px 12px; background: var(--accent); color: var(--bg); font-family: var(--mono); font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; transform: rotate(-2deg); box-shadow: 0 6px 18px rgba(0,0,0,0.45); white-space: nowrap; }
+.vol2-pill { display: inline-block; padding: 5px 12px; background: var(--accent-2); color: var(--bg); font-family: var(--mono); font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; transform: rotate(-2deg); box-shadow: 0 6px 18px rgba(0,0,0,0.45); white-space: nowrap; }
 
 /* ═══ HERO ═══ */
 .hero { position: relative; isolation: isolate; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; overflow: visible; }
@@ -144,7 +145,7 @@ h1, h2, h3 { margin: 0; }
   .hero-foot > span:first-child { order: 1; }
   .hero-foot .scroll-cue { justify-content: center; }
 }
-.tape { display: inline-block; padding: 5px 12px; background: var(--accent); color: var(--bg); font-family: var(--mono); font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; transform: rotate(-2deg); box-shadow: 0 6px 18px rgba(0,0,0,0.3); }
+.tape { display: inline-block; padding: 5px 12px; background: var(--accent-2); color: var(--bg); font-family: var(--mono); font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; transform: rotate(-2deg); box-shadow: 0 6px 18px rgba(0,0,0,0.3); }
 .tape.cyan { background: var(--accent-2); }
 .vol2-inline { display: flex; align-items: center; gap: 10px; padding: 10px 16px; background: rgba(15,17,22,0.6); border: 1px solid var(--line); border-left: 2px solid var(--accent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 .vol2-label { font-size: 10px; letter-spacing: 0.16em; color: var(--accent); white-space: nowrap; }
@@ -305,20 +306,43 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 @media (max-width: 600px) { .show-more { width: 100%; } }
 
 /* ═══ HOSTS ═══ */
-.hosts-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 3.5vw, 48px); }
-@media (max-width: 1080px) { .hosts-grid { grid-template-columns: 1fr 1fr; } }
+.hosts-layout { display: grid; grid-template-columns: 2fr 1fr; gap: clamp(32px, 4vw, 64px); align-items: start; }
+@media (max-width: 1400px) { .hosts-layout { grid-template-columns: 1fr; } }
+.hosts-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 2.5vw, 36px); padding-top: 32px; }
 @media (max-width: 720px)  { .hosts-grid { grid-template-columns: 1fr; } }
-.host .ph { aspect-ratio: 4/5; overflow: hidden; position: relative; }
-.host .ph img { width: 100%; height: 100%; object-fit: cover; object-position: top center; filter: grayscale(20%); transition: filter 0.3s; }
+.host .ph { aspect-ratio: 4/5; overflow: visible; position: relative; }
+.host .ph img { width: 100%; height: calc(100% + 32px); margin-top: -32px; object-fit: cover; object-position: top center; filter: grayscale(20%); transition: filter 0.3s; display: block; position: relative; z-index: 2; }
 .host:hover .ph img { filter: grayscale(0%); }
-.host-row { display: flex; align-items: flex-end; gap: 10px; margin-top: 22px; padding-bottom: 12px; border-bottom: 1px solid var(--accent); }
-.host-name { font-family: var(--serif); font-weight: 600; font-size: clamp(22px, 2.4vw, 32px); letter-spacing: -0.02em; margin: 0; flex: 1; min-width: 0; }
-.host-handle { color: var(--mute); white-space: nowrap; }
-.host-role { font-family: var(--serif); font-style: italic; font-size: 17px; color: var(--accent); margin-top: 14px; line-height: 1.3; }
-.host-bio { font-size: 14.5px; line-height: 1.78; color: var(--fg); opacity: 0.9; margin-top: 14px; max-width: 52ch; }
+.host-row { margin-top: 22px; padding-bottom: 12px; border-bottom: 1px solid var(--accent); }
+.host-name { font-family: var(--serif); font-weight: 600; font-size: clamp(18px, 1.8vw, 28px); letter-spacing: -0.02em; margin: 0; }
+.host-li { position: absolute; bottom: 10px; right: 10px; width: 36px; height: 36px; color: var(--accent); display: flex; align-items: center; justify-content: center; transition: opacity 0.15s; z-index: 3; }
+.host-li:hover { opacity: 0.7; }
+.host-li svg { width: 30px; height: 30px; fill: currentColor; filter: drop-shadow(0 1px 3px rgba(0,0,0,0.7)) drop-shadow(0 0px 6px rgba(0,0,0,0.5)); }
+.host-role { font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--accent); margin-top: 14px; line-height: 1.3; }
 .host-links { display: flex; gap: 18px; margin-top: 20px; color: var(--fg); font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; }
 .host-links a { transition: color 0.15s; }
 .host-links a:hover { color: var(--accent); }
+
+/* Slack panel */
+.slack-panel { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); overflow: hidden; }
+.slack-img { width: 100%; display: block; object-fit: contain; box-sizing: border-box; padding: clamp(20px, 3vw, 36px) clamp(20px, 3vw, 36px) 0; }
+.slack-body { padding: clamp(20px, 3vw, 36px); display: flex; flex-direction: column; gap: 14px; }
+.slack-title { font-family: var(--serif); font-weight: 600; font-size: clamp(22px, 2.4vw, 32px); letter-spacing: -0.02em; margin: 0; }
+.slack-desc { font-size: 14.5px; line-height: 1.78; color: var(--fg); opacity: 0.85; margin: 0; }
+/* Medium: card sits under the hosts, bird left, text right. Small: stacks again. */
+@media (max-width: 1400px) and (min-width: 641px) {
+  .slack-panel { flex-direction: row; align-items: center; }
+  .slack-img { width: 40%; flex: 0 0 40%; padding: clamp(20px, 3vw, 36px); }
+  .slack-body { flex: 1; padding-left: 0; }
+}
+@media (max-width: 640px) { .slack-img { max-height: 260px; } }
+/* Side by side with the hosts: match host card height, image shrinks to fit */
+@media (min-width: 1401px) {
+  .hosts-layout { align-items: stretch; }
+  .slack-img { flex: 1 1 0; height: 0; min-height: 0; padding: 12px 20px 0; }
+  .slack-body { padding: 12px 20px 20px; gap: 10px; }
+}
+
 
 /* ═══ PITCH ═══ */
 .pitch { background: var(--bg-2); display: grid; grid-template-columns: 1.05fr 0.95fr; gap: clamp(36px, 6vw, 80px); align-items: start; }
@@ -333,7 +357,7 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 .step-num { font-family: var(--serif); font-style: italic; font-size: 24px; color: var(--accent); }
 .step-k { font-weight: 600; font-size: 15px; }
 .step-v { font-size: 13px; color: var(--mute); margin-top: 2px; }
-.form-card { background: var(--bg); border: 1px solid var(--line); padding: 32px; position: relative; }
+.form-card { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 32px; position: relative; }
 .form-card .tape { position: absolute; top: -12px; right: 18px; }
 .form-grid { display: grid; gap: 22px; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }

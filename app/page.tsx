@@ -552,8 +552,8 @@ export default function Home() {
               Late-night conversations with the people who keep the internet running while you sleep: the founders, the maintainers, the on-call engineers, and the friends-of-friends with one truly weird production story.
             </p>
             <div className="hero-actions fade-up fade-up-4">
-              <a href="#latest" className="btn btn-primary">Watch the Latest <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg></a>
-              <a href="#archive" className="btn btn-ghost">Browse the Audio Archive <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg></a>
+              <a href="#latest" className="btn btn-primary btn-lg">Watch the Latest <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg></a>
+              <a href="#archive" className="btn btn-ghost btn-lg">Browse the Audio Archive <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg></a>
             </div>
           </div>
           <div className="hero-foot mono">
@@ -688,35 +688,51 @@ export default function Home() {
           <h2>Your <em>hosts,</em> after dark.</h2>
           <span className="tape">The Editors</span>
         </div>
-        <div className="hosts-grid">
-          <div className="host">
-            <div className="ph"><img src="/assets/nick-bio.png" alt="Nick James Laporte" loading="lazy" decoding="async" /></div>
-            <div className="host-row">
-              <h3 className="host-name">Nick James Laporte</h3>
-              <a className="mono host-handle" href="https://www.linkedin.com/in/nicklaporte/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <div className="hosts-layout">
+          <div className="hosts-cards">
+            <div className="hosts-grid">
+              <div className="host">
+                <div className="ph">
+                  <img src="/assets/nick-bio.png" alt="Nick James Laporte" loading="lazy" decoding="async" />
+                  <a className="host-li" href="https://www.linkedin.com/in/nicklaporte/" target="_blank" rel="noopener noreferrer" aria-label="Nick James Laporte on LinkedIn"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+                </div>
+                <div className="host-row">
+                  <h3 className="host-name">Nick James Laporte</h3>
+                </div>
+                <div className="host-role">&quot;Recovering SEO. Designs by candlelight.&quot;</div>
+              </div>
+              <div className="host">
+                <div className="ph">
+                  <img src="/assets/dennis-bio.png" alt="Dennis Edson" loading="lazy" decoding="async" />
+                  <a className="host-li" href="https://www.linkedin.com/in/dennisedson/" target="_blank" rel="noopener noreferrer" aria-label="Dennis Edson on LinkedIn"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+                </div>
+                <div className="host-row">
+                  <h3 className="host-name">Dennis Edson</h3>
+                </div>
+                <div className="host-role">&quot;He edits out our mistakes so we sound smarter than we are.&quot;</div>
+              </div>
+              <div className="host">
+                <div className="ph">
+                  <img src="/assets/aj-bio.png" alt="A.J. La Porte" loading="lazy" decoding="async" />
+                  <a className="host-li" href="https://www.linkedin.com/in/ajlaporte/" target="_blank" rel="noopener noreferrer" aria-label="A.J. La Porte on LinkedIn"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+                </div>
+                <div className="host-row">
+                  <h3 className="host-name">A.J. La Porte</h3>
+                </div>
+                <div className="host-role">&quot;Co-host, producer, and the reason there&apos;s a plan.&quot;</div>
+              </div>
             </div>
-            <div className="host-role">&quot;Recovering SEO. Designs by candlelight.&quot;</div>
-            <p className="host-bio">Nick Laporte is the founder, host, and chaos coordinator of Developers:After Dark. When he&apos;s not convincing developers to open up about their fears on a podcast, he&apos;s building things out of PVC pipe and buying domain names no one asked for. He considers the show &quot;more than 1s and 0s,&quot; which is either very profound or a cry for help. Probably both.</p>
           </div>
-          <div className="host">
-            <div className="ph"><img src="/assets/dennis-bio.png" alt="Dennis Edson" loading="lazy" decoding="async" /></div>
-            <div className="host-row">
-              <h3 className="host-name">Dennis Edson</h3>
-              <a className="mono host-handle" href="https://www.linkedin.com/in/dennisedson/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <div className="slack-panel">
+            <img src="/assets/slack-community.webp" alt="Developers After Dark Slack community" className="slack-img" loading="lazy" decoding="async" />
+            <div className="slack-body">
+              <h3 className="slack-title">Join the Community</h3>
+              <p className="slack-desc">Connect with the developers, designers, and digital makers who show up in every episode. The conversation keeps going after the mic cuts out.</p>
+              <a className="btn btn-primary btn-lg" href="https://join.slack.com/t/devsafterdark/shared_invite/zt-4hllwk6wk-mESYlS9WrnmcFudoCSRpEw" target="_blank" rel="noopener noreferrer" style={{alignSelf:'flex-start'}}><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zm1.271 0a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zm0 1.271a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zm10.122 2.521a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zm-1.268 0a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zm-2.523 10.122a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zm0-1.268a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/></svg> Join Slack</a>
             </div>
-            <div className="host-role">&quot;He edits out our mistakes so we sound smarter than we are.&quot;</div>
-            <p className="host-bio">Dennis Edson co-hosts, edits, and somehow keeps Developers:After Dark from sounding like a conference call gone wrong. Armed with a license to create awesome things, Dennis is the quiet backbone of the operation, the kind of person who writes &quot;very clear notes&quot; in the comments of a budget doc while everyone else is panicking. He is the show&apos;s signal-to-noise ratio.</p>
-          </div>
-          <div className="host">
-            <div className="ph"><img src="/assets/aj-bio.png" alt="AJ" loading="lazy" decoding="async" /></div>
-            <div className="host-row">
-              <h3 className="host-name">A.J. La Porte</h3>
-              <a className="mono host-handle" href="https://www.linkedin.com/in/ajlaporte/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-            </div>
-            <div className="host-role">&quot;Co-host, producer, and the reason there&apos;s a plan.&quot;</div>
-            <p className="host-bio">A.J. LaPorte is the producer and co-host of Developers:After Dark, which means he&apos;s the one making sure things actually happen while Nick talks and Dennis edits. Part of the legendary LaPorte duo on the show, A.J. brings the structure to the storytelling, the kind of behind-the-scenes energy that makes everyone else look organized. He has not yet bought a domain name for this.</p>
           </div>
         </div>
+
       </section>
 
       {/* PITCH */}
