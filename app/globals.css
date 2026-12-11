@@ -324,7 +324,7 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 .host-links a:hover { color: var(--accent); }
 
 /* Slack panel */
-.slack-panel { display: flex; flex-direction: column; border: 1px solid var(--line); background: var(--paper); overflow: hidden; }
+.slack-panel { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); overflow: hidden; }
 .slack-img { width: 100%; display: block; object-fit: contain; box-sizing: border-box; padding: clamp(20px, 3vw, 36px) clamp(20px, 3vw, 36px) 0; }
 .slack-body { padding: clamp(20px, 3vw, 36px); display: flex; flex-direction: column; gap: 14px; }
 .slack-title { font-family: var(--serif); font-weight: 600; font-size: clamp(22px, 2.4vw, 32px); letter-spacing: -0.02em; margin: 0; }
@@ -357,7 +357,7 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 .step-num { font-family: var(--serif); font-style: italic; font-size: 24px; color: var(--accent); }
 .step-k { font-weight: 600; font-size: 15px; }
 .step-v { font-size: 13px; color: var(--mute); margin-top: 2px; }
-.form-card { background: var(--bg); border: 1px solid var(--line); padding: 32px; position: relative; }
+.form-card { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 32px; position: relative; }
 .form-card .tape { position: absolute; top: -12px; right: 18px; }
 .form-grid { display: grid; gap: 22px; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
