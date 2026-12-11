@@ -331,7 +331,6 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 /* Side by side with the hosts: match host card height, image shrinks to fit */
 @media (min-width: 1101px) {
   .hosts-layout { align-items: stretch; }
-  .slack-panel { margin-top: 32px; }
   .slack-img { flex: 1 1 0; height: 0; min-height: 0; padding: 12px 20px 0; }
   .slack-body { padding: 12px 20px 20px; gap: 10px; }
 }
