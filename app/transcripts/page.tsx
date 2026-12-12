@@ -34,6 +34,8 @@ export default function TranscriptsPage() {
             const label = String(ep.num).padStart(3, "0");
             return (
               <a key={ep.num} className="tx-card" href="#" aria-label={`Transcript for episode ${label}: ${ep.title}`}>
+                <img src={`https://i.ytimg.com/vi/${ep.youtubeId}/mqdefault.jpg`} alt="" className="tx-bg" loading="lazy" decoding="async" />
+                <div className="tx-shade" aria-hidden="true"></div>
                 <div className="tx-num mono">EP-{label}</div>
                 <div className="tx-title">{ep.title}</div>
                 {ep.guest && <div className="tx-guest">with {ep.guest}</div>}
