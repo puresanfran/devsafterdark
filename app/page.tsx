@@ -882,7 +882,7 @@ export default function Home() {
         </div>
         <div className="col">
           <h4 className="mono">Read</h4>
-          <a href="#">Transcripts <em style={{fontStyle:'italic',opacity:0.6}}>(coming soon)</em></a><a href="#">Newsletter <em style={{fontStyle:'italic',opacity:0.6}}>(coming soon)</em></a>
+          <a href="/transcripts">Transcripts</a><a href="#">Newsletter <em style={{fontStyle:'italic',opacity:0.6}}>(coming soon)</em></a>
         </div>
       </footer>
       {/* IMAGE MODAL */}

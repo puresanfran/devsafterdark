@@ -1,0 +1,35 @@
+import type { Metadata } from "next";
+import SiteHeader from "../components/SiteHeader";
+import SiteFooter from "../components/SiteFooter";
+
+export const metadata: Metadata = {
+  title: "Transcripts | Devs:After Dark",
+  description: "Read along with Devs:After Dark. Transcripts of our late-night conversations with the people who build the internet.",
+};
+
+export default function TranscriptsPage() {
+  return (
+    <>
+      <SiteHeader />
+
+      {/* Short interior hero. Swap the image by changing --page-hero-img on this element. */}
+      <section className="page-hero" aria-label="Transcripts header" style={{ ["--page-hero-img" as string]: 'url("/assets/hero-bg.jpg")' }}>
+        <div className="hero-bg-wrap" aria-hidden="true">
+          <div className="hero-bg"></div>
+        </div>
+        <div className="hero-grain" aria-hidden="true"></div>
+        <div className="page-title-card">
+          <h1 className="page-title">Transcripts</h1>
+        </div>
+      </section>
+
+      <main className="frame page-body">
+        <p className="page-intro">
+          Read along with the show. Transcripts are added one episode at a time.
+        </p>
+      </main>
+
+      <SiteFooter />
+    </>
+  );
+}

@@ -323,6 +323,15 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 .host-links a { transition: color 0.15s; }
 .host-links a:hover { color: var(--accent); }
 
+/* ═══ INTERIOR PAGE TEMPLATE ═══ */
+.page-hero { position: relative; isolation: isolate; height: clamp(260px, 30vw, 380px); }
+.page-hero .hero-bg { background-image: var(--page-hero-img, url("/assets/hero-bg.jpg")); background-position: center; }
+@media (max-width: 768px) { .page-hero .hero-bg { background-image: var(--page-hero-img, url("/assets/hero-bg.jpg")); } }
+.page-title-card { position: absolute; left: 50%; bottom: 0; transform: translate(-50%, 50%); z-index: 20; max-width: calc(100% - 2 * 24px); padding: clamp(18px, 3vw, 30px) clamp(32px, 6vw, 80px); text-align: center; background: rgba(22,24,30,0.96); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); box-shadow: 0 8px 40px rgba(0,0,0,0.55); }
+.page-title { font-family: var(--serif); font-weight: var(--heading-weight); font-size: clamp(36px, 5.5vw, 64px); line-height: 1; letter-spacing: -0.03em; margin: 0; }
+.page-body { padding-top: clamp(96px, 12vw, 150px); min-height: 40vh; }
+.page-intro { font-family: var(--serif); font-style: italic; font-size: clamp(17px, 2vw, 22px); line-height: 1.6; text-align: center; max-width: 620px; margin: 0 auto; opacity: 0.9; }
+
 /* Slack panel */
 .slack-panel { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); overflow: hidden; }
 .slack-img { width: 100%; display: block; object-fit: contain; box-sizing: border-box; padding: clamp(20px, 3vw, 36px) clamp(20px, 3vw, 36px) 0; }
