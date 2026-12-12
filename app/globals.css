@@ -332,21 +332,28 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 .page-body { padding-top: clamp(96px, 12vw, 150px); min-height: 40vh; }
 .page-intro { font-family: var(--serif); font-style: italic; font-size: clamp(17px, 2vw, 22px); line-height: 1.6; text-align: center; max-width: 620px; margin: 0 auto; opacity: 0.9; }
 
-.page-intro { margin-bottom: clamp(36px, 5vw, 64px); }
+.page-intro { max-width: none; white-space: nowrap; margin-bottom: 28px; }
+@media (max-width: 760px) { .page-intro { white-space: normal; } }
+.tx-search { display: flex; align-items: center; gap: 12px; max-width: 560px; margin: 0 auto; padding: 0 18px; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; color: var(--mute); transition: border-color 0.15s; }
+.tx-search:focus-within { border-color: var(--accent); color: var(--accent); }
+.tx-search input { flex: 1; min-width: 0; padding: 16px 0; background: transparent; border: none; outline: none; color: var(--fg); font-family: var(--sans); font-size: 16px; }
+.tx-search input::placeholder { color: var(--mute); }
+.tx-count { text-align: center; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mute); margin: 14px 0 clamp(28px, 4vw, 44px); }
+.tx-empty { text-align: center; font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--mute); padding: 48px 0; }
 .tx-grid { display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
 @media (max-width: 1100px) { .tx-grid { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 800px) { .tx-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 560px) { .tx-grid { grid-template-columns: repeat(2, 1fr); } }
 .tx-card { position: relative; overflow: hidden; isolation: isolate; aspect-ratio: 1; display: flex; flex-direction: column; gap: 8px; padding: clamp(14px, 1.6vw, 20px); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--fg); transition: background 0.15s; min-width: 0; }
 .tx-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
-.tx-shade { position: absolute; inset: 0; z-index: -1; background: rgba(16,30,56,0.78); transition: background 0.2s; }
+.tx-shade { position: absolute; inset: 0; z-index: -1; background: rgba(24,24,27,0.62); transition: background 0.2s; }
 .tx-card > :not(.tx-bg):not(.tx-shade) { position: relative; }
-.tx-card:hover .tx-shade { background: rgba(16,30,56,0.55); }
+.tx-card:hover .tx-shade { background: rgba(24,24,27,0.40); }
 .tx-card:hover .tx-read { color: var(--accent); }
-.tx-num { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
-.tx-title { font-family: var(--serif); font-size: clamp(14px, 1.25vw, 17px); font-weight: 500; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
-.tx-guest { font-size: 12px; color: var(--mute); line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.tx-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 10px; letter-spacing: 0.08em; color: var(--mute); }
+.tx-num { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+.tx-title { text-shadow: 0 1px 10px rgba(0,0,0,0.65); font-family: var(--serif); font-size: clamp(17px, 1.6vw, 22px); font-weight: 500; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.tx-guest { text-shadow: 0 1px 8px rgba(0,0,0,0.7); font-size: 14px; color: rgba(243,238,226,0.82); line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tx-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; letter-spacing: 0.08em; color: rgba(243,238,226,0.8); text-shadow: 0 1px 8px rgba(0,0,0,0.7); }
 .tx-read { transition: color 0.15s; }
 
 /* Slack panel */
