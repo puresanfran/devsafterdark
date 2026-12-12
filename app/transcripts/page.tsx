@@ -12,8 +12,8 @@ export default function TranscriptsPage() {
     <>
       <SiteHeader />
 
-      {/* Short interior hero. Swap the image by changing --page-hero-img on this element. */}
-      <section className="page-hero" aria-label="Transcripts header" style={{ ["--page-hero-img" as string]: 'url("/assets/hero-bg.jpg")' }}>
+      {/* Short interior hero. Swap the image by changing --page-hero-img on this element (banner is 1707 x 282). */}
+      <section className="page-hero" aria-label="Transcripts header" style={{ ["--page-hero-img" as string]: 'url("/assets/transcripts-hero.jpg")' }}>
         <div className="hero-bg-wrap" aria-hidden="true">
           <div className="hero-bg"></div>
         </div>

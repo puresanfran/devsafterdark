@@ -324,7 +324,7 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 .host-links a:hover { color: var(--accent); }
 
 /* ═══ INTERIOR PAGE TEMPLATE ═══ */
-.page-hero { position: relative; isolation: isolate; height: clamp(260px, 30vw, 380px); }
+.page-hero { position: relative; isolation: isolate; height: clamp(170px, 13.5vw, 280px); }
 .page-hero .hero-bg { background-image: var(--page-hero-img, url("/assets/hero-bg.jpg")); background-position: center; }
 @media (max-width: 768px) { .page-hero .hero-bg { background-image: var(--page-hero-img, url("/assets/hero-bg.jpg")); } }
 .page-title-card { position: absolute; left: 50%; bottom: 0; transform: translate(-50%, 50%); z-index: 20; max-width: calc(100% - 2 * 24px); padding: clamp(18px, 3vw, 30px) clamp(32px, 6vw, 80px); text-align: center; background: rgba(22,24,30,0.96); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); box-shadow: 0 8px 40px rgba(0,0,0,0.55); }
