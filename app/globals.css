@@ -329,7 +329,7 @@ section.frame { padding: var(--section-py) var(--pad-x); }
 @media (max-width: 768px) { .page-hero .hero-bg { background-image: var(--page-hero-img, url("/assets/hero-bg.jpg")); } }
 .page-title-card { position: absolute; left: 50%; bottom: 0; transform: translate(-50%, 50%); z-index: 20; max-width: calc(100% - 2 * 24px); padding: clamp(18px, 3vw, 30px) clamp(32px, 6vw, 80px); text-align: center; background: rgba(22,24,30,0.96); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); box-shadow: 0 8px 40px rgba(0,0,0,0.55); }
 .page-title { font-family: var(--serif); font-weight: var(--heading-weight); font-size: clamp(36px, 5.5vw, 64px); line-height: 1; letter-spacing: -0.03em; margin: 0; }
-.page-body { padding-left: var(--pad-x); padding-right: var(--pad-x); padding-top: clamp(96px, 12vw, 150px); min-height: 40vh; }
+.page-body { padding-left: var(--pad-x); padding-right: var(--pad-x); padding-top: clamp(96px, 12vw, 150px); padding-bottom: var(--section-py); min-height: 40vh; }
 .page-intro { font-family: var(--serif); font-style: italic; font-size: clamp(17px, 2vw, 22px); line-height: 1.6; text-align: center; max-width: 620px; margin: 0 auto; opacity: 0.9; }
 
 .page-intro { max-width: none; white-space: nowrap; margin-bottom: 28px; }
